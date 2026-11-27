@@ -163,3 +163,7 @@ Emoji:
     Markup : Code appears between colons :EMOJICODE:
 
 :mask:
+
+# Win Information
+Win Khant Ko Ko
+682115510
